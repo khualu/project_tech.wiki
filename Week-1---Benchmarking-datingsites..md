@@ -1,10 +1,10 @@
-# Concepten datingssites
-* "LF>DATE", Dating gericht op gemeenschappelijke interesses in games.
-... Het concept is gericht op het vinden van interesses in games of genres met daarbij het doel om een gamedate te organiseren in eerste instantie. Vanuit daar kunnen gebruikers kiezen om elkaar dan ook in het echt op te zoeken. 
-* "ANIDATE", gericht op interesses in japanse popcultuur zoals manga, anime, cosplay en eten.
-... Dit zou eventueel ook een combinatie kunnen worden met de gamingsite. Echter kan het te complex worden om een fatsoenlijke user experience op te zetten. 
-* "Scattered", concept waarbij mensen geen gehele foto's van hun lichaam mogen plaatsen, maar van losse lichaamsdelen.
-* "Sea Pool", aan de hand van een aantal gekozen voorwaarden krijgen gebruikers op willekeurige volgorde andere gebruikers te zien die voldoen aan deze voorwaarden. Geen mogelijkheid om een overview te krijgen van de volledige groep. 
+**** Concepts for potential dating sites
+* **"LF>DATE"**, Dating site aiming for finding partners on common gaming interests or experiences.
+... The concept focusses on finding common interests in the gaming world, so people can first meet each other online. The first goal of finding a partner is making a "gaming date", afterwards the users can choose to possibly see each other in real life. 
+* **"ANIDATE"**, dating focussed on weeb/weeaboo culture, stuff like japanese popculture, anime, manga, cosplay and japanese food.
+... This could potentially be combined with the gaming dating site. 
+* **"Scattered"**, the point of this concept is that you cannot post pictures of your whole body. The pictures that represent you need to be "scattered".  
+* **"Sea Pool"**, based on conditions you give, the app shows you at random all the people that meet those conditions. 
 
 # Create a benchmark
 
