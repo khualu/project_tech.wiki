@@ -9,7 +9,7 @@
 * **"Sea Pool"**, based on conditions you give, the app shows you at random all the people that meet those conditions. 
 
 ## EDIT 
-_I decided with doing the gaming idea. I think this idea lies closest within my interest and media knowledge. After doing some research I found out that there aren't a lot of these gaming dating sites. But I managed to find some. Also there is someone else in the Netherlands trying to develop and design a gaming [dating site called MIAI](https://www.ad.nl/binnenland/studenten-ontwikkelen-tinder-voor-gamers~ac637420/?referrer=https://www.google.com/). 
+_I decided with doing the gaming idea. I think this idea lies closest within my interest and media knowledge. After doing some research I found out that there aren't a lot of these gaming dating sites. But I managed to find some. Also there is someone else in the Netherlands trying to develop and design a gaming [dating site called MIAI](https://www.ad.nl/binnenland/studenten-ontwikkelen-tinder-voor-gamers~ac637420/?referrer=https://www.google.com/)._
 
 ## Create a benchmark
 
