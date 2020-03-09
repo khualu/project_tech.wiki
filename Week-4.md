@@ -127,3 +127,44 @@ app.post('/', function(req, res) {
 })
 
 ```
+
+## ESlint
+After looking around for a small bit of time, I decided to just go with ESlint. Everywhere I looked and if I google `NodeJS lint`, I got as first result ESlint. Also since I'm using Visual Studio Code there's an extension for using the linter like a build-in function. 
+
+![ESlint extension](https://imgur.com/3pE7gSY.png)
+
+It was really easy to get it working. Just install the extension. Then run `npm install -g eslint`, then run `eslint --init` and then it's working. Very nice. 
+
+## Packages research DATE
+For testing purposes I was looking for a npm package that makes `Date.now()` give a visibly understandable date back. I looked at two different packages. These were called `dateformat` and `date-format`. Very creative naming. In the end I choose the latter. Because the use of it was a lot easier and more understandable. 
+
+### `DATE-FORMAT` [I CHOSE THIS ONE]
+![DATE-FORMAT](https://imgur.com/SdQUf7A.png)
+
+### `DATEFORMAT`
+![DATEFORMAT](https://imgur.com/6moBUsz.png)
+
+## USER-REQUIREMENT LIST
+This URL is going to be based around what features I think I need to have to get the jobstory working as I intend to. 
+
+### Must have
+* Be able to save your favorite games on the server
+* Saving games, ties this information to a user on the server
+* Saved games are going to be rendered on the site
+* Ability to change your favorite games
+* Communication with the video games API, so users can look up their favorite games
+* Matching mechanism to match different users based on their games
+* Ability to upload pictures onto the database
+
+### Should have
+* Matching mechanism not only working on favorite games, but also human features
+* Possibility to add games yourself to the database if they aren't findable through API
+* Add videos of your favorite plays that you've made
+
+### Could have
+* Connectivity to gaming platforms (like Steam, Epic Games, Battle.net, etc)
+* Calendar to make gaming dates together
+* Voice chat connectivity
+
+### Won't have
+* A social feed of what potential matches are sharing
